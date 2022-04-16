@@ -7,16 +7,16 @@ Updates the to-do list platform into a format that can be used for personal or p
 
 <details> <summary><h2>Platform</h2></summary>
 
-  The current platform being created and updated will be Android-based using the Nougat (7.1.1) API 25. It is currently set out to be a hybrid app.
+  The current platform being created and updated will be Android-based using the Nougat (7.1.1) API 25. It is currently set out to be a native application for initial development.
 </details>
   <details> <summary><h2>Front/Back End Support</h2></summary>
   Front End Development
 
-  > Will utilize ReactJS for support in front-end development.
+  > Will utilize XML/Java for interface in front-end development.
   
   Back End Development
 
-  > Will utilize NodeJS for suypport in back-end development.
+  > Will utilize a writable database for support in back-end development.
 </details>
     <details> <summary><h2>Highlighted Functionality</h2></summary>
   <details> <summary><b>Setting goals how they should be</b></summary>
