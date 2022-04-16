@@ -13,7 +13,7 @@
 > * Created foundations for back-end database
 > * Created Dashboard and Add Goal page
 
-## Version 0.5 [04/14/22] 
+### Version 0.5 [04/14/22] 
 > * Further development of database
 > * Implemented some graphical components 
 
